@@ -1,0 +1,15 @@
+# Data files created when the projects run
+To-Do List/todos.json
+Employee CSV Report/employees.csv
+Employee CSV Report/department_summary.csv
+Log File Analyzer/app.log
+System Info Report/system_report.html
+Website Uptime Checker/*.csv
+Duplicate File Finder/*.csv
+
+# Demo folders the scripts create for you
+File Organizer/demo_messy_folder/
+Duplicate File Finder/demo_duplicates/
+Folder Backup/demo_project/
+Folder Backup/backups/
+Folder Backup/backup.log
